@@ -1,0 +1,10 @@
+test_dijkstra_known (__main__.T.test_dijkstra_known) ... ok
+test_knapsack_bruteforce (__main__.T.test_knapsack_bruteforce) ... ok
+test_sort_edge_cases (__main__.T.test_sort_edge_cases) ... ok
+test_sorts_agree (__main__.T.test_sorts_agree) ... ok
+test_tsp_valid_and_bounded (__main__.T.test_tsp_valid_and_bounded) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.013s
+
+OK
